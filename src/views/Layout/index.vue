@@ -1,4 +1,12 @@
+<script setup>
+import LayoutNav from "@/views/Layout/component/LayoutNav.vue";
+import LayoutHeader from "@/views/Layout/component/LayoutHeader.vue";
+import LayoutFooter from "@/views/Layout/component/LayoutFooter.vue";
+</script>
+
 <template>
-  <div>我是布局页</div>
+  <LayoutNav />
+  <LayoutHeader />
   <RouterView />
+  <LayoutFooter />
 </template>
