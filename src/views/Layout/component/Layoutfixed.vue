@@ -14,7 +14,7 @@ const categoryStore = useCategoryStore();
       <RouterLink class="logo" to="/" />
       <!-- 导航区域 -->
       <ul class="app-header-nav">
-        <li class="home" v-for="item in categoryList" :key="item.id">
+        <li class="home" v-for="item in categoryStore.categoryList" :key="item.id">
           <RouterLink :to="'/list/' + item.id">{{ item.name }}</RouterLink>
         </li>
       </ul>
