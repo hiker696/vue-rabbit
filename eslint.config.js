@@ -21,4 +21,7 @@ export default defineConfig([
 
   js.configs.recommended,
   ...pluginVue.configs['flat/essential'],
+  rules: {
+    'vue/no-multiple-template-root': 'off',
+  }
 ])

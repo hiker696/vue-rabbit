@@ -1,4 +1,5 @@
-import "./assets/main.css";
+// 引入全局样式
+import "./styles/common.scss";
 
 import { createApp } from "vue";
 import { createPinia } from "pinia";
